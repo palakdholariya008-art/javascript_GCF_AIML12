@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Tables</title>
+</head>
+
+<body>
+
+    <script>
+        // let a = 1;
+        // while (a < 11) {
+        //     let b = 1;
+        //     while (b < 11) {
+        //         // Using template literals (backticks) for cleaner code
+        //         document.write(`${a} * ${b} = ${a * b} <br>`);
+        //         b++;
+        //     }
+        //     // Adds a space between each table (e.g., between the 1s and 2s)
+        //     document.write("<br>"); 
+        //     a++;
+        //}
+        // var grade = window.prompt("Enter the grade here: ")
+        // switch (grade) {
+        //     case 'A':
+        //         document.write("You passed in first_class.")
+        //         document.write("<hr>")
+        //         break
+        //     case 'B':
+        //         document.write("You passed in second_class")
+        //         break
+        //     case 'C':
+        //         document.write("You passed an average")
+        //         break
+        //     default:
+        //         document.write("Enter the proper grade system")
+        //1. break statement
+        for(var i=1; i<=5; i++){
+            if(i==3){
+                break;
+            }
+            console.log(i); 
+            document.write(i+"<br>");
+        }
+
+        //2. continue statement
+        for(var j=1; j<=5; j++){
+            if(j%2!==1){
+                continue; 
+            }
+            console.log(j);
+            document.write(j + "<br>");
+        }
+
+    </script>
+
+</body>
+
+</html>
